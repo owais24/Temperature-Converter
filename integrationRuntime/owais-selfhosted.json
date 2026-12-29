@@ -1,0 +1,6 @@
+{
+	"name": "owais-selfhosted",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
