@@ -1,0 +1,16 @@
+{
+	"name": "owsdatafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6e3d04b4-bc91-4c76-8c74-7b4d807f7bb4",
+		"tenantId": "57cbf613-6b74-495a-ad18-8aa580ea6d1e"
+	}
+}
